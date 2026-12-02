@@ -10,7 +10,7 @@ redirect_from:
   - /cv/
 ---
 
-<p><a href="{{ '/files/cv.pdf' | relative_url }}?v=20261125">Download CV (PDF)</a></p>
+<p><a href="{{ '/files/cv.pdf' | relative_url }}?v=20261202">Download CV (PDF)</a></p>
 
 ## Profile
 
@@ -41,7 +41,7 @@ I hold a PhD in Management and Information Systems from University Paris-Dauphin
 
 <div class="dissertation-card">
   <h3>PhD in Management</h3>
-  <p><strong>Title:</strong> <em>Governing Data Sharing</em></p>
+  <p><strong>Title:</strong> <em><a href="{{ site.data.home.dissertation.url }}">Governing Data Sharing</a></em></p>
   <p class="entry-meta">2026 · <em>University Paris-Dauphine – PSL</em><br><strong>Supervisor:</strong> Eric Brousseau<br><strong>Reviewers:</strong> Cécile Godé and Pierre-Jean Benghozi</p>
   <p class="dissertation-date">Defended on <time datetime="2026-10-09">9 October 2026</time></p>
 </div>

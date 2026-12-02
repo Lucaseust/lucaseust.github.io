@@ -7,7 +7,7 @@ cv: true
 alternate_url: /en/cv/
 ---
 
-<p><a href="{{ '/files/cv-fr.pdf' | relative_url }}?v=20261125">Télécharger le CV (PDF)</a></p>
+<p><a href="{{ '/files/cv-fr.pdf' | relative_url }}?v=20261202">Télécharger le CV (PDF)</a></p>
 
 ## Profil
 
@@ -38,7 +38,7 @@ Je suis docteur en sciences de gestion (systèmes d’information), de l'Univers
 
 <div class="dissertation-card">
   <h3>Doctorat en sciences de gestion</h3>
-  <p><strong>Titre :</strong> <em>Gouverner le partage de données</em></p>
+  <p><strong>Titre :</strong> <em><a href="{{ site.data.home.dissertation.url }}">Gouverner le partage de données</a></em></p>
   <p class="entry-meta">2026 · <em>Université Paris Dauphine – PSL</em><br><strong>Direction :</strong> Éric Brousseau<br><strong>Rapporteurs :</strong> Cécile Godé et Pierre-Jean Benghozi</p>
   <p class="dissertation-date">Thèse soutenue le <time datetime="2026-10-09">9 octobre 2026</time></p>
 </div>
