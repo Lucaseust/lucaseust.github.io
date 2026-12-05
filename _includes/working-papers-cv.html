@@ -5,7 +5,7 @@
   <h3>{% if french %}Articles publiés dans des actes de conférences internationales à comité de lecture{% else %}Articles published in peer-reviewed international conference proceedings{% endif %}</h3>
   <ul>
     {% for post in cv_conference_papers %}
-      <li><a href="{{ post.link }}">{% if french %}{{ post.cv_title_fr | default: post.title }}{% else %}{{ post.cv_title_en | default: post.title }}{% endif %}</a> — ICIS 2025.</li>
+      <li><a href="{{ post.link }}">{% if french %}{{ post.cv_title_fr | default: post.title }}{% else %}{{ post.cv_title_en | default: post.title }}{% endif %}</a> — {% if french %}{{ post.cv_venue_fr | default: 'ICIS 2025' }}{% else %}{{ post.cv_venue_en | default: 'ICIS 2025' }}{% endif %}.</li>
     {% endfor %}
   </ul>
 

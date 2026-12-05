@@ -6,6 +6,8 @@ featured: true
 cv_working_paper: true
 cv_title_en: The Economics of Data-Sharing
 cv_title_fr: L’économie du partage de données
+cv_venue_en: 46th International Conference on Information Systems (ICIS 2025)
+cv_venue_fr: 46e conférence internationale sur les systèmes d’information (ICIS 2025)
 authors: Lucas Eustache, Eric Brousseau, and Joëlle Toledano
 permalink: /publications/data-sharing-ecosystems/
 date: 2025-12-14
