@@ -4,6 +4,8 @@ collection: publications
 category: conferences
 featured: true
 cv_working_paper: true
+cv_title_en: The Economics of Data-Sharing
+cv_title_fr: L’économie du partage de données
 authors: Lucas Eustache, Eric Brousseau, and Joëlle Toledano
 permalink: /publications/data-sharing-ecosystems/
 date: 2025-12-14

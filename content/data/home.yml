@@ -1,12 +1,12 @@
 bio:
   paragraphs:
-  - Je suis docteur en sciences de gestion et systèmes d’information de l’Université Paris Dauphine – PSL. Mes recherches portent sur la gouvernance organisationnelle
+  - Je suis docteur en sciences de gestion, spécialité systèmes d'information, de l’Université Paris Dauphine – PSL. Mes recherches portent sur la gouvernance organisationnelle
     et institutionnelle du partage de données entre organisations.
   - Ma thèse, dirigée par Éric Brousseau, étudie comment les marchés de données, les écosystèmes de partage et les infrastructures publiques de données
     permettent un partage durable. Je m’intéresse également aux traces numériques et à la gestion des urgences et des catastrophes.
   - 'Je combine enquêtes de terrain et méthodes quantitatives : entretiens, études de cas, économétrie et analyse de textes.'
   paragraphs_en:
-  - I hold a PhD in management and information systems from Paris Dauphine University – PSL. I study the organizational and institutional governance of data sharing between organizations.
+  - I hold a PhD in management sciences, specializing in information systems, from Paris Dauphine University – PSL. I study the organizational and institutional governance of data sharing between organizations.
   - My dissertation, supervised by Éric Brousseau, examined how data markets, data-sharing ecosystems, and public data infrastructures enable sustainable data sharing. I also study digital trace data and emergency and disaster management.
   - 'I combine fieldwork and quantitative methods: interviews, case studies, econometrics, and text analysis.'
 dissertation:
@@ -48,10 +48,12 @@ working_papers:
       nécessitent un accord entre fournisseurs. L’article prolonge la théorie de la cultivation en reliant
       l’accompagnement des utilisateurs à l’autorité sur les données et les conditions d’accès.
   - title: 'Channel Composition: A Measurement Theory for Digital Trace Data'
+    cv_title_en: Channel Composition
+    cv_title_fr: Composition des canaux
     byline: with Paul Favier
     link: https://arxiv.org/abs/2606.29991
-    status: Submitted in 07/2026 to the Journal of Information Technology (JIT)
-    status_fr: Soumis en 07/2026 au Journal of Information Technology (JIT)
+    status: Submitted in July 2026 (FNEGE 1, AJG 4)
+    status_fr: Soumis en juillet 2026 (FNEGE 1, AJG 4)
     title_fr: 'Composition des canaux : une théorie de la mesure des traces numériques'
     note: 'Revised version of “Behind the Content: Wikipedia Mobile Views and Tourism Activity”, presented at AIM 2026.'
     note_fr: 'Version remaniée de « Au-delà du contenu : consultations mobiles de Wikipédia et activité touristique », présentée à AIM 2026.'
@@ -95,8 +97,8 @@ working_papers:
   - title: 'Data liquidity and data market organization'
     byline: Single-authored
     title_fr: 'Liquidité des données et organisation des marchés de données'
-    status: Submitted in 09/2026 to Information Systems Frontiers (ISF)
-    status_fr: Soumis en 09/2026 à Information Systems Frontiers (ISF)
+    status: Submitted in September 2026 (FNEGE 2, AJG 3)
+    status_fr: Soumis en septembre 2026 (FNEGE 2, AJG 3)
     abstract_en: >-
       Data marketplaces facilitate interorganizational exchange, but discovery and pricing alone do not ensure that an
       offering is suitable for a buyer. This study examines how the characteristics of data products relate to the

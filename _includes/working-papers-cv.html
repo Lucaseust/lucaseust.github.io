@@ -1,15 +1,36 @@
 {% assign french = false %}
 {% if include.lang == 'fr' %}{% assign french = true %}{% endif %}
+{% if page.cv %}
+  {% assign cv_conference_papers = site.publications | where: 'cv_working_paper', true %}
+  <h3>{% if french %}Articles publiés dans des actes de conférences internationales à comité de lecture{% else %}Articles published in peer-reviewed international conference proceedings{% endif %}</h3>
+  <ul>
+    {% for post in cv_conference_papers %}
+      <li><a href="{{ post.link }}">{% if french %}{{ post.cv_title_fr | default: post.title }}{% else %}{{ post.cv_title_en | default: post.title }}{% endif %}</a> — ICIS 2025.</li>
+    {% endfor %}
+  </ul>
+
+  <h3>{% if french %}Articles soumis à des revues scientifiques{% else %}Articles submitted to academic journals{% endif %}</h3>
+  <ul>
+    {% for paper in site.data.home.working_papers.items %}
+      {% if paper.status %}
+        <li>{% if paper.link %}<a href="{{ paper.link }}">{% endif %}{% if french %}{{ paper.cv_title_fr | default: paper.title_fr | default: paper.title }}{% else %}{{ paper.cv_title_en | default: paper.title }}{% endif %}{% if paper.link %}</a>{% endif %} — {% if french %}{{ paper.status_fr | default: paper.status }}{% else %}{{ paper.status }}{% endif %}.</li>
+      {% endif %}
+    {% endfor %}
+  </ul>
+
+  <h3>{% if french %}Articles en préparation{% else %}Articles in preparation{% endif %}</h3>
+  <ul>
+    {% for paper in site.data.home.working_papers.items %}
+      {% unless paper.status %}
+        <li>{% if paper.link %}<a href="{{ paper.link }}">{% endif %}{% if french %}{{ paper.cv_title_fr | default: paper.title_fr | default: paper.title }}{% else %}{{ paper.cv_title_en | default: paper.title }}{% endif %}{% if paper.link %}</a>{% endif %}</li>
+      {% endunless %}
+    {% endfor %}
+  </ul>
+{% else %}
 {% assign working_paper_heading = 'h3' %}
 {% if include.show_heading != false %}
   <h3>{% if french %}Travaux en cours{% else %}Working papers{% endif %}</h3>
   {% assign working_paper_heading = 'h4' %}
-{% endif %}
-{% if page.cv %}
-  {% assign cv_working_papers = site.publications | where: 'cv_working_paper', true %}
-  {% for post in cv_working_papers %}
-    {% include archive-single.html heading=working_paper_heading %}
-  {% endfor %}
 {% endif %}
 {% for paper in site.data.home.working_papers.items %}
   <article class="working-paper">
@@ -21,3 +42,4 @@
     {% if paper.link %}<p class="resource-links"><a href="{{ paper.link }}">{% if paper.link_label %}{% if french %}{{ paper.link_label_fr }}{% else %}{{ paper.link_label }}{% endif %}{% elsif french %}Version antérieure (arXiv){% else %}Earlier version (arXiv){% endif %}</a></p>{% endif %}
   </article>
 {% endfor %}
+{% endif %}

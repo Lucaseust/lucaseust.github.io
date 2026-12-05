@@ -7,11 +7,11 @@ cv: true
 alternate_url: /en/cv/
 ---
 
-<p><a href="{{ '/files/cv-fr.pdf' | relative_url }}?v=202612051306">Télécharger le CV (PDF)</a></p>
+<p><a href="{{ '/files/cv-fr.pdf' | relative_url }}?v=202612051413">Télécharger le CV (PDF)</a></p>
 
 ## Profil
 
-Je suis docteur en sciences de gestion (systèmes d’information), de l'Université Paris Dauphine - PSL. Ma thèse, réalisée au sein de Dauphine Recherches en Management et de la Chaire Gouvernance et Régulation sous la direction d'Éric Brousseau, étudie les conditions dans lesquelles les marchés de données, les écosystèmes de partage de données et les infrastructures publiques de données permettent un partage durable des données.
+Je suis docteur en sciences de gestion, spécialité systèmes d'information, de l'Université Paris Dauphine - PSL. Ma thèse, réalisée au sein de Dauphine Recherches en Management et de la Chaire Gouvernance et Régulation sous la direction d'Éric Brousseau, étudie les conditions dans lesquelles les marchés de données, les écosystèmes de partage de données et les infrastructures publiques de données permettent un partage durable des données.
 
 ## Axes de recherche
 
@@ -37,7 +37,7 @@ Je suis docteur en sciences de gestion (systèmes d’information), de l'Univers
 ## Formation
 
 <div class="dissertation-card">
-  <h3>Doctorat en sciences de gestion</h3>
+  <h3>Docteur en sciences de gestion — spécialité systèmes d'information</h3>
   <p><strong>Titre :</strong> <em><a href="{{ site.data.home.dissertation.url }}">Gouverner le partage de données</a></em></p>
   <p class="entry-meta">2026 · <em>Université Paris Dauphine – PSL</em><br><strong>Direction :</strong> Éric Brousseau<br><strong>Rapporteurs :</strong> Cécile Godé et Pierre-Jean Benghozi</p>
   <p class="dissertation-date">Thèse soutenue le <time datetime="2026-10-09">9 octobre 2026</time></p>

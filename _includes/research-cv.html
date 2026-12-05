@@ -1,9 +1,9 @@
 {% assign french = false %}
 {% if include.lang == 'fr' %}{% assign french = true %}{% endif %}
-<h3>{% if french %}Conférences académiques{% else %}Academic conferences{% endif %}</h3>
+<h3>{% if french %}{% if page.cv %}Communications dans des conférences académiques{% else %}Conférences académiques{% endif %}{% else %}{% if page.cv %}Presentations at academic conferences{% else %}Academic conferences{% endif %}{% endif %}</h3>
 {% assign conferences = site.talks | where: 'category', 'conference' | sort: 'date' | reverse %}
 {% for item in conferences %}{% include presentation-item.html item=item lang=include.lang %}{% endfor %}
 
-<h3>{% if french %}Ateliers et séminaires{% else %}Workshops and seminars{% endif %}</h3>
+<h3>{% if french %}{% if page.cv %}Ateliers et séminaires de recherche{% else %}Ateliers et séminaires{% endif %}{% else %}{% if page.cv %}Research workshops and seminars{% else %}Workshops and seminars{% endif %}{% endif %}</h3>
 {% assign workshops = site.talks | where: 'category', 'workshop' | sort: 'date' | reverse %}
 {% for item in workshops %}{% include presentation-item.html item=item lang=include.lang %}{% endfor %}

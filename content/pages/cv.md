@@ -10,11 +10,11 @@ redirect_from:
   - /cv/
 ---
 
-<p><a href="{{ '/files/cv.pdf' | relative_url }}?v=202612051306">Download CV (PDF)</a></p>
+<p><a href="{{ '/files/cv.pdf' | relative_url }}?v=202612051413">Download CV (PDF)</a></p>
 
 ## Profile
 
-I hold a PhD in Management and Information Systems from University Paris-Dauphine - PSL, completed within Dauphine Recherches en Management and the Governance & Regulation Chair. My dissertation, *Governing Data Sharing*, supervised by Eric Brousseau, examined how data markets, data-sharing ecosystems, and public data infrastructures enable sustainable data sharing.
+I hold a PhD in Management Sciences, specializing in Information Systems, from University Paris-Dauphine - PSL, completed within Dauphine Recherches en Management and the Governance & Regulation Chair. My dissertation, *Governing Data Sharing*, supervised by Eric Brousseau, examined how data markets, data-sharing ecosystems, and public data infrastructures enable sustainable data sharing.
 
 ## Research Focus
 
@@ -40,7 +40,7 @@ I hold a PhD in Management and Information Systems from University Paris-Dauphin
 ## Education
 
 <div class="dissertation-card">
-  <h3>PhD in Management</h3>
+  <h3>PhD in Management Sciences — specialization in Information Systems</h3>
   <p><strong>Title:</strong> <em><a href="{{ site.data.home.dissertation.url }}">Governing Data Sharing</a></em></p>
   <p class="entry-meta">2026 · <em>University Paris-Dauphine – PSL</em><br><strong>Supervisor:</strong> Eric Brousseau<br><strong>Reviewers:</strong> Cécile Godé and Pierre-Jean Benghozi</p>
   <p class="dissertation-date">Defended on <time datetime="2026-10-09">9 October 2026</time></p>
