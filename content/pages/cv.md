@@ -10,7 +10,7 @@ redirect_from:
   - /cv/
 ---
 
-<p><a href="{{ '/files/cv.pdf' | relative_url }}?v=202612051424">Download CV (PDF)</a></p>
+<p><a href="{{ '/files/cv.pdf' | relative_url }}?v=202612051436">Download CV (PDF)</a></p>
 
 ## Profile
 

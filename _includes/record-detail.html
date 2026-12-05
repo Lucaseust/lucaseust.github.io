@@ -20,6 +20,7 @@
   {% assign detail_venue = detail_labels.institutions[detail_course.institution] | default: detail_venue %}
 {% endif %}
 <p class="entry-meta">{% if detail_type %}{{ detail_type }} · {% endif %}{% if detail_venue %}{{ detail_venue }} · {% endif %}{% if detail_period %}{{ detail_period }}{% elsif detail_item.collection == 'teaching' %}{{ detail_item.date | date: '%Y' }}{% else %}{{ detail_item.date | date: '%Y-%m' }}{% endif %}{% if detail_location %} · {{ detail_location }}{% endif %}</p>
+{% if detail_item.organizer %}<p class="entry-meta">{% if detail_french %}Organisé par{% else %}Organized by{% endif %} {{ detail_item.organizer }}</p>{% endif %}
 
 {% if detail_course %}
   <p><strong>Format</strong> {{ detail_labels.formats[detail_course.format] | default: detail_course.format }}<br>
